@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OpenCode Desktop oder Zed starten und Git vorbereiten.">
+  <meta name="theme-color" content="#101010">
+  <title>Tools einrichten · Vibe Coding an der HTW</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="reading">
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="wordmark" href="index.html"><span aria-hidden="true"></span> HTW BERLIN</a>
+      <nav class="top-nav" aria-label="Hauptnavigation">
+        <a href="index.html#ablauf">Ablauf</a>
+        <a href="projektideen.html">Projektideen</a>
+      </nav>
+    </div>
+  </header>
+  <main id="inhalt">
+  <div class="article-banner"><div class="shell article-heading"><p class="eyebrow">Workshop · 02</p><h1>Tools einrichten</h1></div></div>
+  <div class="shell article-layout">
+    <aside class="article-sidebar"><nav class="lesson-nav" aria-label="Workshop-Ablauf"><a class="sidebar-label" href="index.html#ablauf">Workshop-Ablauf</a><ol><li><a href="einstieg.html"><span>01</span>Einstieg</a></li><li><a href="setup.html" aria-current="page"><span>02</span>Setup</a></li><li><a href="projektstart.html"><span>03</span>Projektstart</a></li><li><a href="git.html"><span>04</span>Git</a></li><li><a href="skills.html"><span>05</span>Prompts &amp; Skills</a></li><li><a href="weiterbauen.html"><span>06</span>Weiterbauen</a></li></ol></nav><nav class="contents" aria-label="Auf dieser Seite"><p class="sidebar-label">Auf dieser Seite</p><ul><li><a href="#1-projektordner-vorbereiten">1. Projektordner vorbereiten</a></li><li><a href="#2-app-installieren">2. App installieren</a></li><li><a href="#3-projekt-öffnen-und-opencode-starten">3. Projekt öffnen und OpenCode starten</a></li><li><a href="#4-kostenloses-modell-auswählen">4. Kostenloses Modell auswählen</a></li><li><a href="#5-git-lokal-einrichten">5. Git lokal einrichten</a></li></ul></nav></aside>
+    <article class="prose">
+      <p>Wähle einen Weg. <strong>OpenCode Desktop</strong> ist der direkte Einstieg für den Workshop. Wenn du mit <strong>Zed</strong> arbeiten möchtest, installierst du OpenCode als Agent direkt in Zed.</p>
+<h2 id="1-projektordner-vorbereiten">1. Projektordner vorbereiten</h2>
+<p>Erstelle in einen leeren Ordner, an einem Ort, <strong>den du schnell wiederfindest</strong>. Hier ist Platz für deine Idee, zum Beispiel <code>Mein-Webprojekt</code>.</p>
+<h2 id="2-app-installieren">2. App installieren</h2>
+<div class="table-wrap" role="region" aria-label="Tabelle" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>macOS</th>
+<th>Windows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>OpenCode Desktop</strong></td>
+<td>Auf der <a href="https://opencode.ai/desktop#download">Downloadseite von OpenCode Desktop</a> <strong>Apple Silicon</strong> für Macs mit Apple-Chip oder <strong>Intel</strong> auswählen. Unter <strong> → Über diesen Mac</strong> findest du deinen Chip oder Prozessor. Die <code>.dmg</code>-Datei öffnen, <strong>OpenCode</strong> nach <strong>Programme</strong> ziehen und dort starten.</td>
+<td>Auf der <a href="https://opencode.ai/desktop#download">Downloadseite von OpenCode Desktop</a> <strong>Windows x64</strong> für Intel- und AMD-Rechner oder <strong>Windows ARM64</strong> für Windows-on-Arm auswählen. Unter <strong>Einstellungen → System → Info</strong> steht der Systemtyp. Die heruntergeladene <code>.exe</code> ausführen und <strong>OpenCode</strong> über das Startmenü öffnen.</td>
+</tr>
+<tr>
+<td><strong>Zed</strong></td>
+<td><a href="https://zed.dev/download">Zed für macOS herunterladen</a>, die <code>.dmg</code>-Datei öffnen, <strong>Zed</strong> nach <strong>Programme</strong> ziehen und dort starten.</td>
+<td><a href="https://zed.dev/download">Zed für Windows herunterladen</a>, den Installer ausführen und <strong>Zed</strong> über das Startmenü öffnen. Wenn der Download mehrere Varianten anbietet, wähle <strong>x64</strong> oder <strong>ARM64</strong> passend zum Systemtyp.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3-projekt-öffnen-und-opencode-starten">3. Projekt öffnen und OpenCode starten</h2>
+<h3 id="weg-a--opencode-desktop">Weg A · OpenCode Desktop</h3>
+<ol>
+<li>Klicke auf <strong>Open project</strong> oder auf das <strong>+</strong> bei den Projekten in der Seitenleiste.</li>
+<li>Wähle deinen Projektordner aus.</li>
+<li>Falls das Eingabefeld noch fehlt, öffne für dieses Projekt eine <strong>New session</strong>.</li>
+</ol>
+<h3 id="weg-b--zed-mit-opencode">Weg B · Zed mit OpenCode</h3>
+<ol>
+<li>Öffne mit <code>Cmd + O</code> auf dem Mac oder <code>Ctrl + O</code> unter Windows deinen Projektordner in Zed.</li>
+<li>Öffne die Befehlspalette mit <code>Cmd + Shift + P</code> auf dem Mac oder <code>Ctrl + Shift + P</code> unter Windows. Suche nach <code>zed: acp registry</code> und drücke Enter.</li>
+<li>Suche in der Registry nach <strong>OpenCode</strong> und klicke auf <strong>Install</strong>. Die Registry richtet den Agenten für Zed ein.</li>
+<li>Öffne erneut die Befehlspalette, wähle <code>agent: new thread</code> und wähle im Agent-Menü <strong>OpenCode</strong> aus. Im Agent Panel sollte jetzt ein OpenCode-Chat mit Eingabefeld erscheinen.</li>
+</ol>
+<h2 id="4-kostenloses-modell-auswählen">4. Kostenloses Modell auswählen</h2>
+<ol>
+<li>Öffne die Modellauswahl am Eingabefeld und wähle ein verfügbares OpenCode-Modell mit der Kennzeichnung <strong>Free</strong>. Die Modellnamen können sich ändern. Die <a href="https://opencode.ai/docs/console/models/#free-models">aktuelle Modellliste</a> zeigt, welche Modelle als kostenlos geführt werden.</li>
+<li>Wenn kein Free-Modell erscheint oder OpenCode eine Anmeldung anfordert, öffne <strong>Connect provider</strong> beziehungsweise den Anmeldedialog im OpenCode-Thread. Wähle dort den Anbieter <strong>OpenCode</strong> und folge der Anmeldung. Kehre danach zum Projekt zurück und prüfe die Modellauswahl erneut. Falls der Dialog nur kostenpflichtige Optionen anbietet, frag im Workshop nach dem vorgesehenen Gratis-Zugang.</li>
+</ol>
+<p>Du bist bereit für den ersten Prompt, wenn dein Projektordner geöffnet ist, du das OpenCode-Eingabefeld siehst und ein kostenloses Modell ausgewählt ist.</p>
+<h2 id="5-git-lokal-einrichten">5. Git lokal einrichten</h2>
+<p>Für den Workshop speicherst du deine Projektstände auf deinem Rechner. Dafür brauchst du kein GitHub-Konto.</p>
+<h3 id="git-installieren">Git installieren</h3>
+<p>Öffne auf dem Mac <strong>Terminal</strong> oder unter Windows <strong>PowerShell</strong>. Gib dort <code>git --version</code> ein. Wenn eine Versionsnummer erscheint, kannst du direkt mit der Einrichtung weitermachen.</p>
+<div class="table-wrap" role="region" aria-label="Tabelle" tabindex="0"><table>
+<thead>
+<tr>
+<th>macOS</th>
+<th>Windows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wenn Git fehlt, gib <code>xcode-select --install</code> im Terminal ein und bestätige im Dialog die Installation der Command Line Tools. Öffne danach ein neues Terminal und prüfe noch einmal mit <code>git --version</code>. <a href="https://git-scm.com/install/mac">Git für macOS</a></td>
+<td>Lade den passenden Installer für <strong>x64</strong> oder <strong>ARM64</strong> herunter. Führe ihn aus und übernimm die vorgeschlagenen Einstellungen. Öffne danach ein neues PowerShell-Fenster und prüfe noch einmal mit <code>git --version</code>. <a href="https://git-scm.com/install/windows">Git für Windows</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="name-und-e-mail-für-git-hinterlegen">Name und E-Mail für Git hinterlegen</h3>
+<p>Führe die beiden Befehle im Terminal oder in PowerShell aus. Ersetze den Beispielnamen und die Beispieladresse durch deine Angaben. Git trägt sie in deine zukünftigen Commits ein. Dieser Schritt ist einmal pro Benutzerkonto auf dem Rechner nötig. <a href="https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup">Git-Dokumentation zur Ersteinrichtung</a></p>
+<pre><code class="language-sh">git config --global user.name &quot;Dein Name&quot;
+git config --global user.email &quot;du@example.com&quot;
+</code></pre>
+<h3 id="projektordner-für-git-vorbereiten">Projektordner für Git vorbereiten</h3>
+<ol>
+<li><strong>macOS:</strong> Tippe im Terminal <code>cd</code> gefolgt von einem Leerzeichen. Ziehe deinen Projektordner aus dem Finder ins Terminal und drücke Enter.</li>
+<li><strong>Windows:</strong> Öffne deinen Projektordner im Explorer. Klicke in die Adressleiste, tippe <code>powershell</code> und drücke Enter. PowerShell öffnet sich in diesem Ordner.</li>
+<li>Gib <code>git status</code> ein. Wenn Git bereits einen Projektstatus anzeigt, ist der Ordner schon in einer Git-Arbeitskopie. Wenn Git meldet, dass der Ordner zu keinem Repository gehört, führe <code>git init</code> aus. <a href="https://git-scm.com/docs/git-init">Git-Dokumentation zu git init</a></li>
+<li>Gib erneut <code>git status</code> ein. Wenn du jetzt den Projektstatus siehst, ist Git bereit. Sobald deine erste Version funktioniert, kannst du sie als <a href="git.html">ersten Commit speichern</a>.</li>
+</ol>
+
+      <div class="article-next"><a class="primary-link" href="projektstart.html">Weiter · Projektstart <span aria-hidden="true">→</span></a></div>
+    </article>
+  </div>
+</main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><span>Vibe Coding · HTW Berlin</span><a href="#inhalt">Nach oben ↑</a></div>
+  </footer>
+  <div class="visually-hidden" role="status" id="copy-status"></div>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Einen funktionierenden Stand speichern und Versionen vergleichen.">
+  <meta name="theme-color" content="#101010">
+  <title>Zwischenstände sichern · Vibe Coding an der HTW</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="reading">
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="wordmark" href="index.html"><span aria-hidden="true"></span> HTW BERLIN</a>
+      <nav class="top-nav" aria-label="Hauptnavigation">
+        <a href="index.html#ablauf">Ablauf</a>
+        <a href="projektideen.html">Projektideen</a>
+      </nav>
+    </div>
+  </header>
+  <main id="inhalt">
+  <div class="article-banner"><div class="shell article-heading"><p class="eyebrow">Workshop · 04</p><h1>Zwischenstände sichern</h1></div></div>
+  <div class="shell article-layout">
+    <aside class="article-sidebar"><nav class="lesson-nav" aria-label="Workshop-Ablauf"><a class="sidebar-label" href="index.html#ablauf">Workshop-Ablauf</a><ol><li><a href="einstieg.html"><span>01</span>Einstieg</a></li><li><a href="setup.html"><span>02</span>Setup</a></li><li><a href="projektstart.html"><span>03</span>Projektstart</a></li><li><a href="git.html" aria-current="page"><span>04</span>Git</a></li><li><a href="skills.html"><span>05</span>Prompts &amp; Skills</a></li><li><a href="weiterbauen.html"><span>06</span>Weiterbauen</a></li></ol></nav><nav class="contents" aria-label="Auf dieser Seite"><p class="sidebar-label">Auf dieser Seite</p><ul><li><a href="#wichtig">Wichtig:</a></li><li><a href="#1-git-im-projektordner-starten">1. Git im Projektordner starten</a></li><li><a href="#2-den-ersten-zwischenstand-speichern">2. Den ersten Zwischenstand speichern</a></li><li><a href="#3-eine-zweite-version-speichern">3. Eine zweite Version speichern</a></li><li><a href="#4-versionen-vergleichen-und-kurz-wechseln">4. Versionen vergleichen und kurz wechseln</a></li><li><a href="#5-eine-alte-datei-übernehmen-und-als-neuen-stand-speichern">5. Eine alte Datei übernehmen und als neuen Stand speichern</a></li></ul></nav></aside>
+    <article class="prose">
+      <p>Ein <strong>Commit</strong> ist ein gespeicherter Zwischenstand deines Projekts. Du kannst Versionen vergleichen und einen früheren Stand öffnen. Alles passiert lokal auf deinem Rechner. Für die Installation von Git und die Einrichtung von Name und E-Mail siehe <a href="setup.html#5-git-lokal-einrichten">Setup</a>.</p>
+<h2 id="wichtig">Wichtig:</h2>
+<p>Git funktioniert in erster Linie über das Terminal in eurem Rechner, dafür muss man sich normalerweise eine Reihe an Befehlen merken. Wenn man auf Dauer damit arbeiten will, ist es sinnvoll, das alles zu wissen. <strong>ABER:</strong> Man kann auch einfach dem eigenen Coding Agent sagen, das man einen Commit erstellen will, Versionen wechseln will etc.</p>
+<h2 id="1-git-im-projektordner-starten">1. Git im Projektordner starten</h2>
+<ol>
+<li>
+<p><strong>macOS:</strong> Öffne <strong>Terminal</strong>, tippe <code>cd</code> und ein Leerzeichen. Ziehe deinen Projektordner aus dem Finder ins Terminal und drücke Enter.</p>
+</li>
+<li>
+<p><strong>Windows:</strong> Öffne deinen Projektordner im <strong>Explorer</strong>. Klicke in die Adressleiste, tippe <code>powershell</code> und drücke Enter.</p>
+</li>
+<li>
+<p>Gib <code>git status</code> ein. Wenn Git meldet, dass hier kein Repository existiert, führe diese beiden Befehle aus:</p>
+<pre><code class="language-sh">git init
+git status
+</code></pre>
+<p><code>git init</code> richtet die Versionsverwaltung für diesen Ordner ein. Eine Meldung wie <code>No commits yet</code> bedeutet, dass Git bereit ist und du noch keinen Stand gespeichert hast. Falls <code>git status</code> schon vor der Einrichtung funktioniert hat, zeigt <code>git rev-parse --show-toplevel</code> den Ordner, dessen Verlauf du gerade siehst. Prüfe, ob das der Workshop-Projektordner ist. <a href="https://git-scm.com/docs/git-init">Git-Dokumentation zu git init</a></p>
+</li>
+</ol>
+<h2 id="2-den-ersten-zwischenstand-speichern">2. Den ersten Zwischenstand speichern</h2>
+<p>Prüfe zuerst im Browser, ob deine erste Version funktioniert. In diesem Beispiel heißt die Hauptdatei <code>index.html</code>. Falls dein Projekt auch eine CSS- oder JavaScript-Datei hat, nimm deren tatsächliche Dateinamen ebenfalls in den ersten Commit auf.</p>
+<ol>
+<li>
+<p><strong>Dateien ansehen.</strong> <code>git status --short</code> zeigt dir die neuen und geänderten Dateien.</p>
+</li>
+<li>
+<p><strong>Dateien für den Commit auswählen.</strong> Gib <code>git add -- index.html</code> ein. Wiederhole den Befehl für jede weitere Projektdatei, die zum Stand gehört. Du kannst mehrere Namen auf einmal angeben, zum Beispiel <code>git add -- index.html style.css script.js</code>, wenn diese drei Dateien existieren.</p>
+</li>
+<li>
+<p><strong>Auswahl prüfen.</strong> <code>git diff --staged</code> zeigt, welche Änderungen im nächsten Commit gespeichert werden. Mit <code>q</code> verlässt du die Ansicht, falls Git sie seitenweise öffnet.</p>
+</li>
+<li>
+<p><strong>Stand speichern.</strong> Gib diesen Befehl ein:</p>
+<pre><code class="language-sh">git commit -m &quot;Erste Version speichern&quot;
+</code></pre>
+</li>
+<li>
+<p><strong>Commit finden.</strong> <code>git log --oneline</code> zeigt die Versionen mit ihrer kurzen Kennung und ihrem Namen. Die neueste steht oben. Mit <code>q</code> verlässt du bei Bedarf die Ansicht. <a href="https://git-scm.com/docs/git-commit">Git-Dokumentation zu Commits</a></p>
+</li>
+</ol>
+<h2 id="3-eine-zweite-version-speichern">3. Eine zweite Version speichern</h2>
+<p>Wenn eine weitere Änderung funktioniert, kannst du sie auf dieselbe Weise speichern. Wähle die Dateien, die zu dieser Änderung gehören. Im Beispiel ist es nur <code>index.html</code>.</p>
+<pre><code class="language-sh">git diff -- index.html
+git add -- index.html
+git diff --staged
+git commit -m &quot;Oberfläche überarbeiten&quot;
+git log --oneline -2
+</code></pre>
+<p>Jetzt siehst du zwei Einträge. In den nächsten Beispielen steht <code>a1b2c3d</code> für die <strong>ältere Commit-Kennung</strong>. Ersetze sie durch die Kennung aus deinem eigenen Verlauf.</p>
+<h2 id="4-versionen-vergleichen-und-kurz-wechseln">4. Versionen vergleichen und kurz wechseln</h2>
+<ol>
+<li><strong>Vergleichen.</strong> <code>git diff a1b2c3d HEAD</code> zeigt die Unterschiede zwischen der älteren Version und deinem aktuellen Commit. <code>HEAD</code> bezeichnet hier den Stand, den du gerade geöffnet hast.</li>
+<li><strong>Vor dem Wechsel prüfen.</strong> Gib <code>git status --short</code> ein. Wechsle die Version, sobald die Ausgabe leer ist. Falls Dateien aufgelistet sind, sichere die Änderungen, die du behalten möchtest, zuerst in einem Commit.</li>
+<li><strong>Ältere Version öffnen.</strong> Gib <code>git switch --detach a1b2c3d</code> ein. Git zeigt möglicherweise <code>detached HEAD</code> an. Du befindest dich jetzt vorübergehend in einem früheren Zwischenstand. Öffne oder lade <code>index.html</code> im Browser neu. Behandle diese Ansicht als Vorschau.</li>
+<li><strong>Zurück zur Arbeitsversion.</strong> Gib <code>git switch -</code> ein und lade die Seite im Browser neu. Prüfe mit <code>git log --oneline -2</code>, ob du wieder beim neueren Stand bist. <a href="https://git-scm.com/docs/git-switch">Git-Dokumentation zum Versionswechsel</a></li>
+</ol>
+<h2 id="5-eine-alte-datei-übernehmen-und-als-neuen-stand-speichern">5. Eine alte Datei übernehmen und als neuen Stand speichern</h2>
+<p>Wenn du eine frühere Fassung von <code>index.html</code> übernehmen möchtest, starte auf deiner Arbeitsversion und prüfe mit <code>git status --short</code>, dass keine offenen Änderungen vorliegen. Der erste Befehl übernimmt die <strong>gesamte frühere Fassung dieser Datei</strong>.</p>
+<pre><code class="language-sh">git restore --source=a1b2c3d -- index.html
+git diff -- index.html
+</code></pre>
+<p>Prüfe die Datei im Browser. Wenn du sie übernehmen möchtest, speichere den neuen Stand.</p>
+<pre><code class="language-sh">git add -- index.html
+git commit -m &quot;Frühere Fassung übernehmen&quot;
+git log --oneline -3
+</code></pre>
+<p>Im Verlauf siehst du jetzt alle drei Commits. <a href="https://git-scm.com/docs/git-restore">Git-Dokumentation zum Wiederherstellen von Dateien</a></p>
+
+      <div class="article-next"><a class="primary-link" href="skills.html">Weiter · Prompts &amp; Skills <span aria-hidden="true">→</span></a></div>
+    </article>
+  </div>
+</main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><span>Vibe Coding · HTW Berlin</span><a href="#inhalt">Nach oben ↑</a></div>
+  </footer>
+  <div class="visually-hidden" role="status" id="copy-status"></div>
+</body>
+</html>

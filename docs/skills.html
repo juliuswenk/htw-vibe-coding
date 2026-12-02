@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aufträge formulieren und OpenCode wiederverwendbare Anleitungen geben.">
+  <meta name="theme-color" content="#101010">
+  <title>Prompts, Regeln &amp; Skills · Vibe Coding an der HTW</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="reading">
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="wordmark" href="index.html"><span aria-hidden="true"></span> HTW BERLIN</a>
+      <nav class="top-nav" aria-label="Hauptnavigation">
+        <a href="index.html#ablauf">Ablauf</a>
+        <a href="projektideen.html">Projektideen</a>
+      </nav>
+    </div>
+  </header>
+  <main id="inhalt">
+  <div class="article-banner"><div class="shell article-heading"><p class="eyebrow">Workshop · 05</p><h1>Prompts, Regeln &amp; Skills</h1></div></div>
+  <div class="shell article-layout">
+    <aside class="article-sidebar"><nav class="lesson-nav" aria-label="Workshop-Ablauf"><a class="sidebar-label" href="index.html#ablauf">Workshop-Ablauf</a><ol><li><a href="einstieg.html"><span>01</span>Einstieg</a></li><li><a href="setup.html"><span>02</span>Setup</a></li><li><a href="projektstart.html"><span>03</span>Projektstart</a></li><li><a href="git.html"><span>04</span>Git</a></li><li><a href="skills.html" aria-current="page"><span>05</span>Prompts &amp; Skills</a></li><li><a href="weiterbauen.html"><span>06</span>Weiterbauen</a></li></ol></nav><nav class="contents" aria-label="Auf dieser Seite"><p class="sidebar-label">Auf dieser Seite</p><ul><li><a href="#einen-prompt-formulieren">Einen Prompt formulieren</a></li><li><a href="#eine-projektregel-in-agentsmd-festhalten">Eine Projektregel in AGENTS.md festhalten</a></li><li><a href="#1-den-ordner-für-skills-anlegen">1. Den Ordner für Skills anlegen</a></li><li><a href="#2-grill-with-docs-und-grill-me-hinzufügen">2. Grill with Docs und Grill Me hinzufügen</a></li><li><a href="#3-ponytail-hinzufügen-optional">3. Ponytail hinzufügen (optional)</a></li><li><a href="#4-skills-in-opencode-desktop-ausprobieren">4. Skills in OpenCode Desktop ausprobieren</a></li></ul></nav></aside>
+    <article class="prose">
+      <p>Für den HTW-Workshop brauchst du einen Projektordner, der sich in OpenCode Desktop öffnen lässt. Die Schritte zum Start findest du im <a href="setup.html">Setup</a>. Projektregeln und Skills liegen im Projektordner und können mit ihm weitergegeben werden.</p>
+<h2 id="einen-prompt-formulieren">Einen Prompt formulieren</h2>
+<p>Ein Prompt ist dein Auftrag für die nächste Änderung. Beschreibe das Ziel, den nötigen Kontext und wie du das Ergebnis prüfst. Wenn der Weg noch unklar ist, bitte OpenCode zuerst um einen kurzen Plan. <a href="einstieg.html#3-phase-2--prompten-und-bauen">Mehr zum Arbeitsablauf</a></p>
+<h2 id="eine-projektregel-in-agentsmd-festhalten">Eine Projektregel in <code>AGENTS.md</code> festhalten</h2>
+<p>Lege <code>AGENTS.md</code> direkt im Projektordner an, neben <code>index.html</code>, oder bitte den Agenten, die Datei dort zu erstellen. Halte darin eine Regel fest, die OpenCode bei jeder Änderung berücksichtigen soll. <a href="https://opencode.ai/docs/instructions/">OpenCode-Dokumentation zu Projektregeln</a></p>
+<pre><code class="language-markdown"># Projektregeln
+
+- Halte `index.html` direkt im Browser lauffähig. Gib mir nach jeder Änderung einen kurzen Schritt, mit dem ich das Ergebnis prüfen kann.
+</code></pre>
+<h2 id="1-den-ordner-für-skills-anlegen">1. Den Ordner für Skills anlegen</h2>
+<p>Öffne <strong>Terminal</strong> oder <strong>PowerShell</strong> in deinem Projektordner, wie im <a href="setup.html#projektordner-f%C3%BCr-git-vorbereiten">Git-Abschnitt vom Setup</a> beschrieben. Führe den Befehl für dein Betriebssystem aus.</p>
+<p><strong>macOS</strong></p>
+<pre><code class="language-sh">mkdir -p .agents/skills
+</code></pre>
+<p><strong>Windows (PowerShell)</strong></p>
+<pre><code class="language-powershell">New-Item -ItemType Directory -Force -Path &quot;.agents/skills&quot;
+</code></pre>
+<p>Damit legst du zwei verschachtelte Ordner an. Im Finder blendest du Ordner mit einem Punkt am Anfang mit <code>Cmd + Shift + .</code> ein. Im Windows-Explorer kannst du <code>.agents</code> direkt öffnen, indem du den Pfad zum Projektordner in der Adressleiste um <code>\.agents</code> ergänzt. <a href="https://opencode.ai/docs/skills/">OpenCode-Dokumentation zu Skill-Ordnern</a></p>
+<h2 id="2-grill-with-docs-und-grill-me-hinzufügen">2. Grill with Docs und Grill Me hinzufügen</h2>
+<p><strong>Grill with Docs</strong> stellt Rückfragen zu einer Projektidee und hält geklärte Begriffe im Glossar fest. Grundlegende Entscheidungen können als kurze Entscheidungsnotizen im Projekt landen. <strong>Grill Me</strong> ist die Variante für ein Interview über eine Idee oder einen Plan. <a href="https://github.com/mattpocock/skills#reference">Matt Pococks Übersicht</a></p>
+<ol>
+<li>Öffne <a href="https://github.com/mattpocock/skills">Matt Pococks Skills auf GitHub</a>, klicke auf <strong>Code → Download ZIP</strong> und entpacke die Datei.</li>
+<li>Suche im entpackten Ordner unter <code>skills</code> nach <code>grill-with-docs</code>, <code>grilling</code> und <code>domain-modeling</code>. Kopiere <strong>alle drei Ordner</strong> nach <code>.agents/skills</code>. Grill with Docs lädt die beiden anderen Skills für das Interview und die Dokumentation.</li>
+<li>Für <strong>Grill Me</strong> kopierst du zusätzlich den Ordner <code>grill-me</code> an dieselbe Stelle. Er verwendet den bereits kopierten <code>grilling</code>-Skill.</li>
+<li>Kopiere immer den vollständigen Skill-Ordner mitsamt <code>SKILL.md</code> und den übrigen Dateien. So bleiben zum Beispiel die Glossar- und Entscheidungsvorlagen verfügbar. <a href="https://github.com/mattpocock/skills/blob/main/skills/engineering/grill-with-docs/SKILL.md">Grill with Docs</a> · <a href="https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md">Grill Me</a></li>
+</ol>
+<h2 id="3-ponytail-hinzufügen-optional">3. Ponytail hinzufügen (optional)</h2>
+<p>Für den Workshop reicht der <strong>Ponytail-Skill</strong>, den du bei Bedarf im Chat laden lässt. Er hilft dir dabei, für eine Änderung die einfachste Lösung zu suchen, die deine Anforderungen erfüllt.</p>
+<ol>
+<li>Öffne <a href="https://github.com/DietrichGebert/ponytail">Ponytail auf GitHub</a>, klicke auf <strong>Code → Download ZIP</strong> und entpacke die Datei.</li>
+<li>Kopiere den Ordner <code>skills/ponytail</code> samt Inhalt nach <code>.agents/skills</code>. <a href="https://github.com/DietrichGebert/ponytail/blob/main/INSTALL.md">Ponytail-Installationsanleitung</a></li>
+</ol>
+<p>Deine Projektordner sehen jetzt ungefähr so aus. <code>grill-me</code> ist optional.</p>
+<pre><code class="language-text">Mein-Webprojekt/
+└── .agents/
+    └── skills/
+        ├── domain-modeling/SKILL.md
+        ├── grill-with-docs/SKILL.md
+        ├── grill-me/SKILL.md
+        ├── grilling/SKILL.md
+        └── ponytail/SKILL.md
+</code></pre>
+<h3 id="optional--ponytail-dauerhaft-als-plugin-nutzen">Optional · Ponytail dauerhaft als Plugin nutzen</h3>
+<p>Das Plugin wendet die Ponytail-Regeln in jeder Runde an und ergänzt Befehle wie <code>/ponytail lite</code>. Für diese Variante kannst du den manuellen Kopierschritt für Ponytail überspringen.</p>
+<p>Erstelle im Projektordner eine Datei <code>opencode.json</code>. Wenn dort bereits eine <code>opencode.json</code> oder <code>opencode.jsonc</code> liegt, ergänze den Eintrag in der vorhandenen Datei und behalte die übrigen Einstellungen. Bei einem vorhandenen <code>plugins</code>-Array füge den Paketnamen in diese Liste ein.</p>
+<pre><code class="language-json">{
+  &quot;plugins&quot;: [&quot;@dietrichgebert/ponytail&quot;]
+}
+</code></pre>
+<p>Diese Schreibweise gilt für <strong>OpenCode 2</strong>. In <strong>OpenCode 1</strong> heißt der Schlüssel <code>plugin</code> im Singular. Schließe OpenCode Desktop nach der Änderung, öffne es erneut und starte eine neue Session im Projektordner. <a href="https://github.com/DietrichGebert/ponytail/blob/main/INSTALL.md#opencode">Ponytail für OpenCode</a> · <a href="https://opencode.ai/docs/plugins/">OpenCode-Dokumentation zu Plugins</a></p>
+<h2 id="4-skills-in-opencode-desktop-ausprobieren">4. Skills in OpenCode Desktop ausprobieren</h2>
+<p>Öffne den Projektordner in OpenCode Desktop und starte eine neue Session. Du kannst einen Skill direkt im Chat beim Namen nennen. <a href="https://opencode.ai/docs/skills/">OpenCode-Dokumentation zum Laden von Skills</a></p>
+<div class="table-wrap" role="region" aria-label="Tabelle" tabindex="0"><table>
+<thead>
+<tr>
+<th>Was du ausprobieren möchtest</th>
+<th>Prompt für den Chat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Grill with Docs</strong></td>
+<td>Lade <code>grill-with-docs</code> und prüfe mit mir diese Projektidee: [deine Idee]. Stell mir Rückfragen und halte unsere Entscheidungen fest.</td>
+</tr>
+<tr>
+<td><strong>Grill Me</strong></td>
+<td>Lade <code>grill-me</code> und hilf mir, eine kleine erste Version für diese Idee zu finden: [deine Idee]. Gib mir zu jeder Frage eine Empfehlung.</td>
+</tr>
+<tr>
+<td><strong>Ponytail</strong></td>
+<td>Lade <code>ponytail</code> und schlage die einfachste Umsetzung für diese Änderung vor: [deine Änderung]. Besprich den Vorschlag zuerst mit mir.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Wenn OpenCode einen Skill nicht findet, prüfe, ob du den richtigen Projektordner geöffnet hast und ob die Datei wirklich <code>SKILL.md</code> heißt. Unter Windows kannst du im Explorer die Dateinamenerweiterungen einblenden, um die Endung zu prüfen. Starte dann eine neue Session und probiere den Prompt erneut.</p>
+
+      <div class="article-next"><a class="primary-link" href="weiterbauen.html">Weiter · Weiterbauen <span aria-hidden="true">→</span></a></div>
+    </article>
+  </div>
+</main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><span>Vibe Coding · HTW Berlin</span><a href="#inhalt">Nach oben ↑</a></div>
+  </footer>
+  <div class="visually-hidden" role="status" id="copy-status"></div>
+</body>
+</html>

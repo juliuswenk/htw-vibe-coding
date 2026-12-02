@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Eine Idee eingrenzen und mit einem Coding Agent weiterentwickeln.">
+  <meta name="theme-color" content="#101010">
+  <title>Vibe Coding verstehen · Vibe Coding an der HTW</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="reading">
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="wordmark" href="index.html"><span aria-hidden="true"></span> HTW BERLIN</a>
+      <nav class="top-nav" aria-label="Hauptnavigation">
+        <a href="index.html#ablauf">Ablauf</a>
+        <a href="projektideen.html">Projektideen</a>
+      </nav>
+    </div>
+  </header>
+  <main id="inhalt">
+  <div class="article-banner"><div class="shell article-heading"><p class="eyebrow">Workshop · 01</p><h1>Vibe Coding verstehen</h1></div></div>
+  <div class="shell article-layout">
+    <aside class="article-sidebar"><nav class="lesson-nav" aria-label="Workshop-Ablauf"><a class="sidebar-label" href="index.html#ablauf">Workshop-Ablauf</a><ol><li><a href="einstieg.html" aria-current="page"><span>01</span>Einstieg</a></li><li><a href="setup.html"><span>02</span>Setup</a></li><li><a href="projektstart.html"><span>03</span>Projektstart</a></li><li><a href="git.html"><span>04</span>Git</a></li><li><a href="skills.html"><span>05</span>Prompts &amp; Skills</a></li><li><a href="weiterbauen.html"><span>06</span>Weiterbauen</a></li></ol></nav><nav class="contents" aria-label="Auf dieser Seite"><p class="sidebar-label">Auf dieser Seite</p><ul><li><a href="#1-was-ist-vibe-coding">1. Was ist Vibe Coding?</a></li><li><a href="#2-phase-1--planen">2. Phase 1 · Planen</a></li><li><a href="#3-phase-2--prompten-und-bauen">3. Phase 2 · Prompten und bauen</a></li><li><a href="#4-welche-werkzeuge-benutzen-wir">4. Welche Werkzeuge benutzen wir?</a></li><li><a href="#5-so-arbeiten-wir-im-workshop">5. So arbeiten wir im Workshop</a></li></ul></nav></aside>
+    <article class="prose">
+      <p>In diesem Workshop lernst du, wie du mit einem Coding Agent aus einer groben Idee einen funktionierenden Prototyp machst. Du lernst die Werkzeuge und den Ablauf kennen, mit denen du danach selbst weiterarbeiten kannst. Vorkenntnisse im Programmieren brauchst du für den Einstieg keine.</p>
+<h2 id="1-was-ist-vibe-coding">1. Was ist Vibe Coding?</h2>
+<p>Beim <strong>Vibe Coding</strong> beschreibst du in Alltagssprache, was du bauen oder ändern möchtest. Ein <strong>Coding Agent</strong> ist ein KI-Werkzeug, das mit den Dateien in deinem Projektordner arbeitet. Er kann den vorhandenen Code lesen, dir erklären, wie etwas funktioniert, und Dateien anlegen oder bearbeiten.</p>
+<p>So kannst du schnell ausprobieren, wie eine grafische Idee im Browser aussieht und sich bedienen lässt. Du brauchst dafür eine Idee, einen Projektordner und einen Coding Agent. Du entscheidest, wie der Entwurf aussehen oder sich verhalten soll und woran du erkennst, dass er funktioniert.</p>
+<p>Der Agent kann sich irren, auch wenn seine Erklärung überzeugend klingt. Probiere das Ergebnis deshalb selbst aus. Prüfe, ob die neue Funktion tut, was du wolltest, und ob die Funktionen, die du behalten möchtest, weiterhin funktionieren.</p>
+<h2 id="2-phase-1--planen">2. Phase 1 · Planen</h2>
+<p>Starte mit deiner groben Idee. Überlege dann, <strong>welcher Teil davon zuerst funktionieren soll</strong>, damit du etwas sehen oder ausprobieren kannst. Das ist deine erste Version. Weitere Funktionen kannst du danach einzeln hinzufügen.</p>
+<p>Für eine interaktive Idee kannst du mit diesem Satz anfangen:</p>
+<blockquote>
+<p>Wenn ich ___, dann passiert auf dem Bildschirm ___.</p>
+</blockquote>
+<p>Der Satz hilft dir, eine Aktion und ihre sichtbare Wirkung zu beschreiben. Für eine Animation kannst du auch fragen: <em>Was soll sich verändern und woran erkenne ich, dass die Bewegung so wirkt, wie ich es möchte?</em></p>
+<p>Wenn du noch nicht weißt, wie du die Idee kleiner machen kannst, lass dir vom Agenten Fragen stellen. Ein Skill wie <strong>Grill Me</strong> gibt ihm dafür einen Interviewablauf. Du kannst auch direkt fragen: „Welche kleine Version könnten wir zuerst bauen, die schon etwas von der Idee zeigt?“ Entscheide anschließend, was du zuerst ausprobieren möchtest und wie du es prüfst.</p>
+<h2 id="3-phase-2--prompten-und-bauen">3. Phase 2 · Prompten und bauen</h2>
+<p>Ein <strong>Prompt</strong> ist die Nachricht, die du dem Agenten schickst. Beschreibe darin, was du gerade erreichen willst, was der Agent dazu über dein Projekt wissen muss und wie du das Ergebnis prüfen möchtest. Wenn du unsicher bist, bitte ihn zuerst um einen kurzen Plan und entscheide dann, womit er anfangen soll.</p>
+<ol>
+<li><strong>Eine Änderung beauftragen.</strong> Gib dem Agenten einen überschaubaren Auftrag für deine erste Version oder für die nächste Verbesserung.</li>
+<li><strong>Ergebnis ausprobieren.</strong> Öffne oder aktualisiere die Seite im Browser. Teste die Änderung so, wie du sie später selbst benutzen würdest.</li>
+<li><strong>Beobachtung zurückgeben.</strong> Sag dem Agenten, was passiert ist, was du erwartet hast und was du als Nächstes ändern möchtest.</li>
+<li><strong>Einen funktionierenden Stand speichern.</strong> Sichere ihn mit Git, bevor du weitere Varianten ausprobierst.</li>
+</ol>
+<h3 id="was-heißt-rekursives-arbeiten">Was heißt rekursives Arbeiten?</h3>
+<p>Jede Runde liefert dir etwas für die nächste: eine sichtbare Änderung, einen Fehler oder eine Frage. Wenn du etwas nicht verstehst, kannst du jederzeit nachhaken: „Welche Datei hast du geändert?“, „Was löst diese Bewegung aus?“ oder „Wie kann ich das selbst überprüfen?“ Die Antwort hilft dir zu entscheiden, ob du genauer hinschaust, etwas korrigierst oder die nächste Funktion ausprobierst. Wenn sich dabei die Idee verändert, kannst du auch wieder einen Schritt zurück zur Planung gehen.</p>
+<h2 id="4-welche-werkzeuge-benutzen-wir">4. Welche Werkzeuge benutzen wir?</h2>
+<h3 id="opencode--mit-dem-agenten-arbeiten">OpenCode · mit dem Agenten arbeiten</h3>
+<p>In <strong>OpenCode Desktop</strong> öffnest du den Ordner deines Projekts. Dort besprichst du Ideen mit dem Agenten, beauftragst Änderungen und schaust dir an, welche Dateien und Zeilen er bearbeitet hat. Diese Ansicht heißt <strong>Diff</strong>. Im Diff siehst du die Änderungen am Code. Im Browser siehst du, wie sich das Ergebnis verhält. <a href="setup.html">OpenCode einrichten</a></p>
+<div class="table-wrap" role="region" aria-label="Tabelle" tabindex="0"><table>
+<thead>
+<tr>
+<th>Was du dem Agenten mitgibst</th>
+<th>Wofür du es verwendest</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Prompt</strong></td>
+<td>Dein aktueller Auftrag, zum Beispiel die nächste Änderung.</td>
+</tr>
+<tr>
+<td><strong><code>AGENTS.md</code></strong></td>
+<td>Eine Datei für Regeln, die im ganzen Projekt gelten. Du kannst dort etwa festhalten, wie Änderungen geprüft werden sollen.</td>
+</tr>
+<tr>
+<td><strong>Skill</strong></td>
+<td>Eine Anleitung für eine wiederkehrende Aufgabe, zum Beispiel ein Interview zum Eingrenzen deiner Idee oder eine Prüfung deines Entwurfs.</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="skills.html">Skills in OpenCode einrichten</a></p>
+<h3 id="git--zwischenstände-sichern">Git · Zwischenstände sichern</h3>
+<p><strong>Git</strong> speichert Versionen deines Projekts auf deinem Rechner. Wenn dir ein Stand gefällt und du ihn geprüft hast, kannst du ihn als <strong>Commit</strong> speichern. Ein Commit ist ein Zwischenstand, dem du einen kurzen Namen gibst. So kannst du später zwei Versionen vergleichen, eine frühere Version anschauen oder eine Datei daraus wieder übernehmen. Für diese Arbeit mit Git brauchst du kein GitHub-Konto. <a href="git.html">Git Schritt für Schritt</a></p>
+<h2 id="5-so-arbeiten-wir-im-workshop">5. So arbeiten wir im Workshop</h2>
+<p>Du kannst eine der vorgeschlagenen grafischen Ideen auswählen, sie nach deinen Vorstellungen abwandeln oder mit einer eigenen Idee starten. Formuliere zuerst, was deine kleinste Version zeigen oder tun soll. Sobald du sie ausprobieren kannst, entscheidest du, welche Erweiterung sich lohnt.</p>
+<p>Ich führe dich im Workshop durch die Schritte vom Einstieg bis zum ersten Prototyp. Wenn du schneller bist oder etwas nochmal nachlesen möchtest, kannst du auf der Workshop-Website in deinem Tempo weiterarbeiten. Fragen sind jederzeit willkommen.</p>
+
+      <div class="article-next"><a class="primary-link" href="setup.html">Weiter · Setup <span aria-hidden="true">→</span></a></div>
+    </article>
+  </div>
+</main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><span>Vibe Coding · HTW Berlin</span><a href="#inhalt">Nach oben ↑</a></div>
+  </footer>
+  <div class="visually-hidden" role="status" id="copy-status"></div>
+</body>
+</html>

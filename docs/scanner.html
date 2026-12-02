@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Scanner-Beispiel zum Vibe-Coding-Workshop der HTW Berlin.">
+  <meta name="theme-color" content="#101010">
+  <title>Der kaputte Scanner · Vibe Coding an der HTW</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="reading">
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="wordmark" href="index.html"><span aria-hidden="true"></span> HTW BERLIN</a>
+      <nav class="top-nav" aria-label="Hauptnavigation">
+        <a href="index.html#ablauf">Ablauf</a>
+        <a href="projektideen.html">Projektideen</a>
+      </nav>
+    </div>
+  </header>
+  <main id="inhalt">
+  <div class="article-banner"><div class="shell article-heading"><p class="eyebrow">Workshop · Material</p><h1>Der kaputte Scanner</h1></div></div>
+  <div class="shell article-layout">
+    <aside class="article-sidebar"><nav class="lesson-nav" aria-label="Workshop-Ablauf"><a class="sidebar-label" href="index.html#ablauf">Workshop-Ablauf</a><ol><li><a href="einstieg.html"><span>01</span>Einstieg</a></li><li><a href="setup.html"><span>02</span>Setup</a></li><li><a href="projektstart.html"><span>03</span>Projektstart</a></li><li><a href="git.html"><span>04</span>Git</a></li><li><a href="skills.html"><span>05</span>Prompts &amp; Skills</a></li><li><a href="weiterbauen.html"><span>06</span>Weiterbauen</a></li></ol></nav><nav class="contents" aria-label="Auf dieser Seite"><p class="sidebar-label">Auf dieser Seite</p><ul><li><a href="#die-grafische-idee">Die grafische Idee</a></li><li><a href="#wie-julius-gearbeitet-hat">Wie Julius gearbeitet hat</a></li><li><a href="#wo-skills-ins-spiel-kommen">Wo Skills ins Spiel kommen</a></li><li><a href="#opencode-chat-im-original">OpenCode-Chat im Original</a></li></ul></nav></aside>
+    <article class="prose">
+      <p>Der Scanner verzerrt Bilder wie ein fehlerhaftes Scan-Gerät. Im OpenCode-Chat siehst du zwei Ausschnitte aus der Arbeit daran. Zuerst ging es um Regeln für den Coding Agent, später um einen Fehler beim Laden von Bildern.</p>
+<h2 id="die-grafische-idee">Die grafische Idee</h2>
+<p>Eine kleine erste Version braucht ein Bild und eine waagerechte Scanlinie. Beim Ziehen verrutschen die Bildstreifen oberhalb der Linie. Unterhalb bleibt das Bild unverändert. Zieh die Linie bis zur Bildmitte, um zu prüfen, ob der Unterschied deutlich sichtbar bleibt und du das Motiv noch erkennst.</p>
+<h2 id="wie-julius-gearbeitet-hat">Wie Julius gearbeitet hat</h2>
+<p><strong>Projektregeln festlegen.</strong> Julius bittet OpenCode, Regeln für das gesamte Projekt aufzuschreiben. Ihm sind verständliche Variablennamen, früh beendete Schleifen und einfache Lösungen wichtig. OpenCode legt dafür eine <code>AGENTS.md</code> im Projektordner an. Für dein erstes Projekt reichen ein oder zwei Regeln, die du bei Änderungen tatsächlich brauchst. <a href="skills.html#eine-projektregel-in-agentsmd-festhalten">Beispiel für eine <code>AGENTS.md</code></a></p>
+<p><strong>Einen konkreten Fehler nachbessern.</strong> Im zweiten Ausschnitt berichtet OpenCode, dass eine Sperre nach dem Scan sowohl den Dateiauswahldialog als auch das Laden per Drag-and-drop blockiert hatte. Der Agent beschreibt die Änderung und seine Browserprüfungen. Beim Laden eines neuen Bilds verschwindet jetzt das vorige Scan-Ergebnis. Ob sich das richtig anfühlt, lässt sich direkt ausprobieren. Scanne ein Bild, lade danach ein weiteres und schau, was mit dem Ergebnis passiert.</p>
+<h2 id="wo-skills-ins-spiel-kommen">Wo Skills ins Spiel kommen</h2>
+<p>Die <code>AGENTS.md</code> enthält Regeln, die für das ganze Projekt gelten. Ein Skill bringt einen Ablauf für eine bestimmte Aufgabe mit. In den gezeigten Chat-Ausschnitten ist kein geladener Skill dokumentiert. Am Scanner lässt sich aber zeigen, wo die beiden Werkzeuge zusammenpassen.</p>
+<ul>
+<li><strong>Grill Me</strong> hilft beim Eingrenzen. Für den Scanner könnte der Skill nachfragen, was beim Ziehen der Scanlinie sichtbar werden soll und welcher Effekt für die erste Version reicht.</li>
+<li><strong>Ponytail</strong> hilft bei der Suche nach einer einfachen Umsetzung. Beim Ladefehler könnte der Skill den Agenten dazu anleiten, zuerst die vorhandene Sperre und die Ladefunktion anzuschauen und eine kleine Änderung vorzuschlagen.</li>
+</ul>
+<p><a href="skills.html">Skills in OpenCode einrichten</a></p>
+<h2 id="opencode-chat-im-original">OpenCode-Chat im Original</h2>
+<p>Der Ausschnitt enthält den Auftrag zu den Projektregeln und zwei Antworten von OpenCode. Zwischen der Einrichtung und der Fehlerbehebung fehlen Gesprächsschritte. Der englische Wortlaut ist beibehalten.</p>
+<h3 id="julius--projektregeln-anfordern">Julius · Projektregeln anfordern</h3>
+<blockquote>
+<p>Lets write some instructions for your code agent to follow to ensure quality and consistent coding. It should describe variable naming rules, early exit loop strategies, using the least complicated methods first and other important details you deem important. Make sure it is created in a format that this coding agent always follows when creating code.</p>
+</blockquote>
+<h3 id="opencode--agentsmd-erstellen">OpenCode · <code>AGENTS.md</code> erstellen</h3>
+<p>I'll check the project first, and confirm the exact instructions-file convention OpenCode uses.</p>
+<p>Let me confirm the current rules-file convention in the V2 docs before writing.</p>
+<p>The project is empty (fresh git repo), so I'll create the standard <strong><code>AGENTS.md</code></strong> at the root — OpenCode loads it automatically for every session in this workspace, no config needed.</p>
+<p>Created <strong><code>AGENTS.md</code></strong> at the project root — 209 lines. OpenCode auto-loads it for every session in this workspace (the instructions are already active in this conversation), so the rules apply to all future code, no config needed.</p>
+<p><strong>What's in it</strong></p>
+<div class="table-wrap" role="region" aria-label="Tabelle" tabindex="0"><table>
+<thead>
+<tr>
+<th><strong>Section</strong></th>
+<th><strong>Covers</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Precedence</td>
+<td>Correctness → Clarity → Consistency → Simplicity → Brevity</td>
+</tr>
+<tr>
+<td>Project facts</td>
+<td>Placeholders for build/typecheck/lint/test commands</td>
+</tr>
+<tr>
+<td>Least complicated thing</td>
+<td>A 7-rung ladder ending in &quot;write new code,&quot; plus no speculative abstraction</td>
+</tr>
+<tr>
+<td>Read before write</td>
+<td>Smallest diff, match surrounding style, don't delete what you don't understand</td>
+</tr>
+<tr>
+<td><strong>Naming</strong></td>
+<td>Table by kind, booleans as <strong><code>is/has/can</code></strong>, no magic values, banned filler names, no shadowing</td>
+</tr>
+<tr>
+<td><strong>Control flow</strong></td>
+<td>Guard clauses, no <strong><code>else</code></strong> after return, max 2 nesting levels, positive conditions</td>
+</tr>
+<tr>
+<td><strong>Loops</strong></td>
+<td>Built-ins over index loops, <strong><code>continue</code></strong> over nesting, no <strong><code>forEach</code></strong> for early exit, bounded <strong><code>while</code></strong></td>
+</tr>
+<tr>
+<td>Functions</td>
+<td>≤3 params, no boolean flags, pure by default, I/O at the edges</td>
+</tr>
+<tr>
+<td>Errors / Types / Comments / Tests / Security / Deps</td>
+<td>Fail fast, no <strong><code>any</code></strong>, comment <em>why</em>, deterministic tests, parameterized queries</td>
+</tr>
+<tr>
+<td>Definition of done</td>
+<td>A checklist the agent must satisfy before claiming success</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two things worth doing next</strong></p>
+<ol>
+<li>Fill in section 1 (language, build, lint, test commands) — right now agents will search the repo or ask instead of guessing.</li>
+<li>It's currently untracked (<strong><code>?? AGENTS.md</code></strong>). Want me to commit it?</li>
+</ol>
+<p>If you'd rather these rules apply to <em>every</em> project, copy it to <strong><code>~/.config/opencode/AGENTS.md</code></strong> instead — global rules load before project ones, and project rules can override the specifics.</p>
+<h3 id="opencode--bilder-nach-dem-scan-wieder-laden">OpenCode · Bilder nach dem Scan wieder laden</h3>
+<p>Fixed. The button and drop were wired correctly — the bug was the state lock I added: after a scan finished, <strong><code>updateUI()</code></strong> disabled the file input and <strong><code>addFiles()</code></strong> returned early, so the picker never opened and drops showed the hint but added nothing.</p>
+<p><strong>Change:</strong> loading is now allowed in every state. If the platen is frozen from a finished scan, <strong><code>addFiles()</code></strong> resets the scan first, then loads, so you can always add more images. Removed the input disabling and the now-dead <strong><code>fileBtn</code></strong> reference and CSS.</p>
+<p><strong>Verified in the browser</strong></p>
+<ul>
+<li>Clicking <strong><code>LOAD IMAGES</code></strong> fires the hidden input's click.</li>
+<li>The change handler loads a picked file.</li>
+<li>A drop event loads a file.</li>
+<li>After a completed scan: input is enabled, dropping a new image clears the output to <strong><code>NO SIGNAL</code></strong>, returns to the editable platen, and adds the image (2 total in the test).</li>
+<li>No console errors.</li>
+</ul>
+<p>One consequence worth knowing: loading after a scan discards that scan result, since the platen has to go live again.</p>
+
+      <div class="article-next"><a class="primary-link" href="projektstart.html">Zum Projektstart <span aria-hidden="true">↗</span></a></div>
+    </article>
+  </div>
+</main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><span>Vibe Coding · HTW Berlin</span><a href="#inhalt">Nach oben ↑</a></div>
+  </footer>
+  <div class="visually-hidden" role="status" id="copy-status"></div>
+</body>
+</html>

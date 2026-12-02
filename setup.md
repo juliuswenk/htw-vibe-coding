@@ -4,9 +4,8 @@ Wähle einen Weg. **OpenCode Desktop** ist der direkte Einstieg für den Worksho
 
 ## 1. Projektordner vorbereiten
 
-Falls du einen Workshop-Ordner als ZIP-Datei bekommen hast, entpacke ihn zuerst. Auf dem Mac öffnest du die ZIP-Datei per Doppelklick, unter Windows per Rechtsklick und **Alle extrahieren**. Wähle später den entpackten Ordner, in dem die Projektdateien liegen.
 
-Falls du ohne Vorlage startest, erstelle in **Dokumente** einen leeren Ordner namens `HTW-Poster`. Den öffnest du anschließend in der App.
+Erstelle in einen leeren Ordner, an einem Ort, **den du schnell wiederfindest**. Hier ist Platz für deine Idee, zum Beispiel `Mein-Webprojekt`.
 
 ## 2. App installieren
 
@@ -35,7 +34,7 @@ Falls du ohne Vorlage startest, erstelle in **Dokumente** einen leeren Ordner na
 1. Öffne die Modellauswahl am Eingabefeld und wähle ein verfügbares OpenCode-Modell mit der Kennzeichnung **Free**. Die Modellnamen können sich ändern. Die [aktuelle Modellliste](https://opencode.ai/docs/console/models/#free-models) zeigt, welche Modelle als kostenlos geführt werden.
 2. Wenn kein Free-Modell erscheint oder OpenCode eine Anmeldung anfordert, öffne **Connect provider** beziehungsweise den Anmeldedialog im OpenCode-Thread. Wähle dort den Anbieter **OpenCode** und folge der Anmeldung. Kehre danach zum Projekt zurück und prüfe die Modellauswahl erneut. Falls der Dialog nur kostenpflichtige Optionen anbietet, frag im Workshop nach dem vorgesehenen Gratis-Zugang.
 
-**Bereit für den ersten Prompt:** Dein Projektordner ist geöffnet, du siehst das leere OpenCode-Eingabefeld und ein kostenloses Modell ist ausgewählt. Lass das Fenster für die erste Workshop-Übung offen.
+Du bist bereit für den ersten Prompt, wenn dein Projektordner geöffnet ist, du das OpenCode-Eingabefeld siehst und ein kostenloses Modell ausgewählt ist.
 
 ## 5. Git lokal einrichten
 
@@ -63,4 +62,13 @@ git config --global user.email "du@example.com"
 1. **macOS:** Tippe im Terminal `cd` gefolgt von einem Leerzeichen. Ziehe deinen Projektordner aus dem Finder ins Terminal und drücke Enter.
 2. **Windows:** Öffne deinen Projektordner im Explorer. Klicke in die Adressleiste, tippe `powershell` und drücke Enter. PowerShell öffnet sich in diesem Ordner.
 3. Gib `git status` ein. Wenn Git bereits einen Projektstatus anzeigt, ist der Ordner schon in einer Git-Arbeitskopie. Wenn Git meldet, dass der Ordner zu keinem Repository gehört, führe `git init` aus. [Git-Dokumentation zu git init](https://git-scm.com/docs/git-init)
-4. Gib erneut `git status` ein. Wenn du jetzt den Projektstatus siehst, ist Git bereit. Den ersten Commit machst du in der Workshop-Übung.
+4. Gib erneut `git status` ein. Wenn du jetzt den Projektstatus siehst, ist Git bereit. Sobald deine erste Version funktioniert, kannst du sie als [ersten Commit speichern](git-versionierung.md).
+
+## 6. Erste Version im Browser öffnen
+
+1. Schreib im OpenCode-Chat, was deine erste Version zeigen soll. Wenn dir noch eine Idee fehlt, schau in die [Projektideen](Projektideen.md). Diesen Prompt kannst du anpassen.
+
+   > Lege in diesem Ordner eine `index.html` an, die ich direkt im Browser öffnen kann. Wenn ich [Aktion], dann passiert [sichtbare Veränderung].
+
+2. Öffne den Projektordner im Finder oder Explorer und ziehe `index.html` in ein Browserfenster. Falls die Datei dort fehlt, frag den Agenten, in welchem Ordner er sie gespeichert hat.
+3. Probiere die Aktion aus, die du im Prompt beschrieben hast. Wenn das Ergebnis anders aussieht oder reagiert als erwartet, beschreib dem Agenten genau, was du beobachtest. Lade die Seite nach jeder Änderung mit `Cmd + R` (Mac) oder `Ctrl + R` (Windows) neu und probiere es erneut.

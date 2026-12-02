@@ -1,10 +1,20 @@
 # Skills in OpenCode Desktop einrichten
 
-Für den HTW-Workshop brauchst du einen Projektordner, der sich in OpenCode Desktop öffnen lässt. Die Schritte zum Start findest du in `setup.md`. Die Skills kommen in deinen Projektordner und können mit ihm weitergegeben werden.
+Für den HTW-Workshop brauchst du einen Projektordner, der sich in OpenCode Desktop öffnen lässt. Die Schritte zum Start findest du im [Setup](setup.md). Projektregeln und Skills liegen im Projektordner und können mit ihm weitergegeben werden.
+
+## Eine Projektregel in `AGENTS.md` festhalten
+
+Lege `AGENTS.md` direkt im Projektordner an, neben `index.html`, oder bitte den Agenten, die Datei dort zu erstellen. Halte darin eine Regel fest, die OpenCode bei jeder Änderung berücksichtigen soll. [OpenCode-Dokumentation zu Projektregeln](https://opencode.ai/docs/instructions/)
+
+```markdown
+# Projektregeln
+
+- Halte `index.html` direkt im Browser lauffähig. Gib mir nach jeder Änderung einen kurzen Schritt, mit dem ich das Ergebnis prüfen kann.
+```
 
 ## 1. Den Ordner für Skills anlegen
 
-Öffne **Terminal** oder **PowerShell** in deinem Projektordner, wie im Git-Abschnitt von `setup.md` beschrieben. Führe den Befehl für dein Betriebssystem aus.
+Öffne **Terminal** oder **PowerShell** in deinem Projektordner, wie im [Git-Abschnitt vom Setup](setup.md#projektordner-für-git-vorbereiten) beschrieben. Führe den Befehl für dein Betriebssystem aus.
 
 **macOS**
 
@@ -39,13 +49,14 @@ Für den Workshop reicht der **Ponytail-Skill**, den du bei Bedarf im Chat laden
 Deine Projektordner sehen jetzt ungefähr so aus. `grill-me` ist optional.
 
 ```text
-HTW-Poster/
+Mein-Webprojekt/
 └── .agents/
     └── skills/
+        ├── domain-modeling/SKILL.md
         ├── grill-with-docs/SKILL.md
         ├── grill-me/SKILL.md
+        ├── grilling/SKILL.md
         └── ponytail/SKILL.md
-        └── ponytail-audit/SKILL.md
 ```
 
 ### Optional · Ponytail dauerhaft als Plugin nutzen
@@ -68,8 +79,8 @@ Diese Schreibweise gilt für **OpenCode 2**. In **OpenCode 1** heißt der Schlü
 
 | Was du ausprobieren möchtest | Prompt für den Chat |
 | --- | --- |
-| **Grill with Docs** | Lade `grill-with-docs` und prüfe mit mir die Idee für einen interaktiven Poster-Generator. Stell mir für den Workshop jeweils eine Frage und warte auf meine Antwort. |
-| **Grill Me** | Lade `grill-me` und hinterfrage meinen Plan für den Poster-Generator. Gib mir zu jeder Frage eine Empfehlung. |
-| **Ponytail** | Lade `ponytail` und schlage die einfachste Umsetzung für einen Wechsel zwischen zwei Farbpaletten vor. Besprich den Vorschlag zuerst mit mir. |
+| **Grill with Docs** | Lade `grill-with-docs` und prüfe mit mir diese Projektidee: [deine Idee]. Stell mir Rückfragen und halte unsere Entscheidungen fest. |
+| **Grill Me** | Lade `grill-me` und hilf mir, eine kleine erste Version für diese Idee zu finden: [deine Idee]. Gib mir zu jeder Frage eine Empfehlung. |
+| **Ponytail** | Lade `ponytail` und schlage die einfachste Umsetzung für diese Änderung vor: [deine Änderung]. Besprich den Vorschlag zuerst mit mir. |
 
-Wenn OpenCode einen Skill nicht findet, prüfe, ob du den Ordner **HTW-Poster** in Desktop geöffnet hast und ob die Datei wirklich `SKILL.md` heißt. Unter Windows kannst du im Explorer die Dateinamenerweiterungen einblenden, um die Endung zu prüfen. Starte dann eine neue Session und probiere den Prompt erneut.
+Wenn OpenCode einen Skill nicht findet, prüfe, ob du den richtigen Projektordner geöffnet hast und ob die Datei wirklich `SKILL.md` heißt. Unter Windows kannst du im Explorer die Dateinamenerweiterungen einblenden, um die Endung zu prüfen. Starte dann eine neue Session und probiere den Prompt erneut.
