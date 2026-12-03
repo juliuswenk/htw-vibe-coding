@@ -14,6 +14,8 @@ Lege `AGENTS.md` direkt im Projektordner an, neben `index.html`, oder bitte den 
 
 ## 1. Den Ordner für Skills anlegen
 
+[Vibe-Coding-Skills auf GitHub ansehen](https://github.com/juliuswenk/vibe-coding-skills)
+
 Öffne **Terminal** oder **PowerShell** in deinem Projektordner, wie im [Git-Abschnitt vom Setup](setup.md#projektordner-für-git-vorbereiten) beschrieben. Führe den Befehl für dein Betriebssystem aus.
 
 **macOS**
